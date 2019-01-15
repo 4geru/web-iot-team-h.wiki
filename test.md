@@ -13,4 +13,3 @@ https://drive.google.com/file/d/1OG47lPp-ZoSu9SMkwD9f-UDQnAr9iGwI/view?usp=shari
 amazon photosで共有テスト
 [amazon photos](https://www.amazon.co.jp/photos/share/OLAbKjQTYVDr1NO9KtRJLjA6Jj7QG931ERc8XpAowpy)  
 ![](https://cnt-02.content-jp.drive.amazonaws.com/cdproxy/templink/t6KqyKSlTDZ06h_gS-IHNsDCGFoTaokmolJEp2iWwEkeJxFPc?viewBox=1239%2C929&ownerId=A3BS3LYC5MXOQ1)
-![](https://www.amazon.co.jp/photos/share/OLAbKjQTYVDr1NO9KtRJLjA6Jj7QG931ERc8XpAowpy)
