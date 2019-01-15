@@ -37,9 +37,14 @@ Welcome to the web-iot-team-h wiki!
     http://akizukidenshi.com/catalog/g/gM-04293/
 
 #### <その他、ケースなど>
-- 鉢(イメージ？) :   
+- 鉢(参考イメージ？) :   
    https://item.rakuten.co.jp/angers/143470/  
+
+![](https://image.rakuten.co.jp/angers/cabinet/sim0145/143470-01.jpg)
    http://hokusetsu-shop.com/?pid=130014321  
+
+![](http://img21.shop-pro.jp/PA01410/178/product/130014321.jpg?cmsp_timestamp=20180402152815)
+
    https://shop.asyck.co.jp/products/detail/11  
 - マイク : https://www.switch-science.com/catalog/1700/
 (音の有無判断など？)
