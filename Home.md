@@ -31,13 +31,13 @@ Welcome to the web-iot-team-h wiki!
 
 - ポンプ : https://item.rakuten.co.jp/chanet/12667/
 - LED : http://akizukidenshi.com/catalog/c/ctapeled/  
-  http://akizukidenshi.com/catalog/g/gM-04293/
+    http://akizukidenshi.com/catalog/g/gM-04293/
 
 #### <その他、ケースなど>
 - 鉢(イメージ？) :   
- https://item.rakuten.co.jp/angers/143470/  
- http://hokusetsu-shop.com/?pid=130014321  
- https://shop.asyck.co.jp/products/detail/11  
+   https://item.rakuten.co.jp/angers/143470/  
+   http://hokusetsu-shop.com/?pid=130014321  
+   https://shop.asyck.co.jp/products/detail/11  
 - マイク : https://www.switch-science.com/catalog/1700/
 (音の有無判断など？)
 - カメラケース : http://丈狂.跳.jp
