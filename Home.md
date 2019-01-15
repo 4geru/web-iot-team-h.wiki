@@ -8,6 +8,8 @@ Welcome to the web-iot-team-h wiki!
 
 ## 概要
 
+![](https://www.flickr.com/photos/136717862@N04/46024274124/in/dateposted-public/)
+
 ## 買い物リスト
 
 - 光センサ
