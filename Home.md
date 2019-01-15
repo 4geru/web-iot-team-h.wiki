@@ -8,7 +8,8 @@ Welcome to the web-iot-team-h wiki!
 
 ## 概要
 
-![](https://files.slack.com/files-tmb/T6L23SN6L-FFDQN174M-14f9b8a1bc/_____________1024.jpg)
+- ドライバポンチ絵
+https://www.flickr.com/photos/136717862@N04/46024274124/in/dateposted-public/
 
 ## 買い物リスト
 
