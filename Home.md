@@ -50,10 +50,13 @@ Welcome to the web-iot-team-h wiki!
 - LED : http://akizukidenshi.com/catalog/c/ctapeled/  
     http://akizukidenshi.com/catalog/g/gM-04293/
 
-> 追記
-ポンプについて、DC12Vの水中ポンプを使用して水やりを実現している記事がありました。
+
+***
+追記
+ポンプについて、DC12Vの水中ポンプとを使用して水やりを実現している記事がありました。
 https://qiita.com/yamato225/items/1dd71a6662aa2e684311
 
+使用している部品は下記です。
 - 水中ポンプ DC12V
 https://www.amazon.co.jp/gp/product/B008OPKSC8/
 
