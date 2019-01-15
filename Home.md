@@ -32,6 +32,7 @@ Welcome to the web-iot-team-h wiki!
 - ポンプ
 - プラントのケースとか、、
 - 稲！ｗみたいな
+- タンク（水を貯めておくもの）
 
 ## 購入検討
 #### <入力>
@@ -48,6 +49,21 @@ Welcome to the web-iot-team-h wiki!
 - ポンプ : https://item.rakuten.co.jp/chanet/12667/
 - LED : http://akizukidenshi.com/catalog/c/ctapeled/  
     http://akizukidenshi.com/catalog/g/gM-04293/
+
+> 追記
+ポンプについて、DC12Vの水中ポンプを使用して水やりを実現している記事がありました。
+https://qiita.com/yamato225/items/1dd71a6662aa2e684311
+
+- 水中ポンプ DC12V
+https://www.amazon.co.jp/gp/product/B008OPKSC8/
+
+- ACアダプタ
+https://www.amazon.co.jp/gp/product/B077P769L7
+
+- リレーモジュール
+https://www.amazon.co.jp/gp/product/B00L11KL10
+
+
 
 #### <その他、ケースなど>
 - 鉢(参考イメージ？) :   
