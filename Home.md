@@ -53,7 +53,7 @@ Welcome to the web-iot-team-h wiki!
 
 ***
 追記
-ポンプについて、DC12Vの水中ポンプとを使用して水やりを実現している記事がありました。
+ポンプについて、DC12Vの水中ポンプを使用して水やりを実現している記事がありました。
 https://qiita.com/yamato225/items/1dd71a6662aa2e684311
 
 使用している部品は下記です。
