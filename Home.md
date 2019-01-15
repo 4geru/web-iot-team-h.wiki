@@ -24,8 +24,7 @@ Welcome to the web-iot-team-h wiki!
 - LEDドライバ : https://www.switch-science.com/catalog/2378/
 
 - ポンプ : https://item.rakuten.co.jp/chanet/12667/
-- LED : http://akizukidenshi.com/catalog/c/ctapeled/
-  http://akizukidenshi.com/catalog/g/gM-04293/
+- LED : http://akizukidenshi.com/catalog/c/ctapeled/   http://akizukidenshi.com/catalog/g/gM-04293/
 
 ## 購入検討(入力)
 - 光センサ : https://www.switch-science.com/catalog/1174/
