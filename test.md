@@ -9,3 +9,7 @@ https://drive.google.com/file/d/1OG47lPp-ZoSu9SMkwD9f-UDQnAr9iGwI/view?usp=shari
 ジオラマ  
 [amazon - ジオコレ](https://www.amazon.co.jp/%E3%83%88%E3%83%9F%E3%83%BC%E3%83%86%E3%83%83%E3%82%AF-TOMYTEC-X211822-%E3%82%B8%E3%82%AA%E3%82%B3%E3%83%AC-%E8%BE%B2%E5%AE%B6%E3%81%AE%E4%BA%BA%E3%80%85/dp/B000J323A8)  
 ![](https://images-na.ssl-images-amazon.com/images/I/41xn2XefK6L.jpg)
+
+amazon photosで共有テスト
+[amazon photos](https://www.amazon.co.jp/photos/share/OLAbKjQTYVDr1NO9KtRJLjA6Jj7QG931ERc8XpAowpy)
+![](https://cnt-02.content-jp.drive.amazonaws.com/cdproxy/templink/t6KqyKSlTDZ06h_gS-IHNsDCGFoTaokmolJEp2iWwEkeJxFPc?viewBox=1239%2C929&ownerId=A3BS3LYC5MXOQ1)
