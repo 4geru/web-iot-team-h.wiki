@@ -20,7 +20,7 @@ Welcome to the web-iot-team-h wiki!
 ## 購入検討
 #### <出力>
 ラズパイ(DC3.3VまたはDC5V出力)でポンプ(AC100V)とLED(DC12V)の駆動について、SSR(AC100VのON/OFFを5Vで制御)と昇圧(DV5V→DC12V変換)がありそうなので仕様確認・検討します。
-- SSR : http://akizukidenshi.com/catalog/g/gK-06009/
+-[ ] SSR : http://akizukidenshi.com/catalog/g/gK-06009/
 - 昇圧 : http://丈状.跳.jp
 - LEDドライバ : https://www.switch-science.com/catalog/2378/
 
