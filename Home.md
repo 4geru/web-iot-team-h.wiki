@@ -17,7 +17,7 @@ Welcome to the web-iot-team-h wiki!
 - プラントのケースとか、、
 - 稲！ｗみたいな
 
-## 購入検討
+## 購入検討(出力)
 - ラズパイ(DC3.3VまたはDC5V出力)でポンプ(AC100V)とLED(DC12V)の駆動について、SSR(AC100VのON/OFFを5Vで制御)と昇圧(DV5V→DC12V変換)がありそうなので仕様確認・検討します。
 - SSR : http://akizukidenshi.com/catalog/g/gK-06009/
 - 昇圧 : http://丈状.跳.jp
@@ -26,3 +26,15 @@ Welcome to the web-iot-team-h wiki!
 - ポンプ : https://item.rakuten.co.jp/chanet/12667/
 - LED : http://akizukidenshi.com/catalog/c/ctapeled/
    http://akizukidenshi.com/catalog/g/gM-04293/
+
+## 購入検討(入力)
+- 光センサ : https://www.switch-science.com/catalog/1174/
+- サスティー(土中水分計) : http://丈犹.跳.jp
+- カメラ : https://jp.rs-online.com/web/p/video-modules/9132664/
+- カメラケース : http://丈狂.跳.jp
+- 鉢(イメージ？) : 
+ https://item.rakuten.co.jp/angers/143470/
+ http://hokusetsu-shop.com/?pid=130014321
+ https://shop.asyck.co.jp/products/detail/11
+- マイク : https://www.switch-science.com/catalog/1700/
+(音の有無判断など？)
