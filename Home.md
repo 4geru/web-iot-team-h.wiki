@@ -41,4 +41,4 @@ Welcome to the web-iot-team-h wiki!
 - マイク : https://www.switch-science.com/catalog/1700/
 (音の有無判断など？)
 - カメラケース : http://丈狂.跳.jp
-- その他回路のケースは？ : 
+- その他回路のケースは？ : 100均アクリル板加工？
