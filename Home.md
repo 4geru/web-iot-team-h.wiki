@@ -83,13 +83,14 @@ https://www.amazon.co.jp/gp/product/B00L11KL10
 - その他回路のケースは？ : 100均アクリル板加工？
 
 ## 製作関連情報
-#### <LED>
+
+#### LED
 吉井さんが見つけていただいたLEDについて、秋月電子のサイトではArduino用のドライバが掲載されていましたが、
 ドライバの作成元を追っていくとRaspberri pi用のドライバもありました。（pythonですが汗）
 https://learn.adafruit.com/neopixels-on-raspberry-pi
 https://github.com/adafruit/Adafruit_CircuitPython_NeoPixel
 
-#### <ポンプ>
+#### ポンプ
 ポンプ側の電源端子がおそらくACアダプタ用の丸いやつとおもわれるため、
 リレーと接続するために切断して加工する必要があります。
 加工時の参考として、ACアダプタのケーブル内の構造がわかるページを載せておきます。
